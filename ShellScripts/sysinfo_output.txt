@@ -1,0 +1,16 @@
+System Information Report | Deepanshu Sharma | 2601630029 | 2026-12-06 09:33:26 UTC
+------------------------------------------------------------
+CPU(s):                                  8
+Model name:                              Intel(R) Core(TM) i5-10310U CPU @ 1.70GHz
+Core(s) per socket:                      4
+Socket(s):                               1
+Total memory: 3.7Gi
+Used memory: 507Mi
+
+Top 3 processes by CPU usage:
+PID      %CPU     %MEM     COMMAND
+      1  0.0  0.3 systemd
+      2  0.0  0.0 init-systemd(Ub
+      3  0.0  0.0 init-watcher
+
+Report generated successfully.
