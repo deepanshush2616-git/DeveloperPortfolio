@@ -1,0 +1,60 @@
+===== HOME DIRECTORY =====
+total 92
+drwxr-x--- 12 deepeanshu deepanshu  4096 Dec  6 09:26 .
+drwxr-xr-x  3 root       root       4096 Dec  3 11:24 ..
+-rw-------  1 deepeanshu deepanshu 19347 Dec  3 14:11 .bash_history
+-rw-r--r--  1 deepeanshu deepanshu   220 Nov 24 13:36 .bash_logout
+-rw-r--r--  1 deepeanshu deepanshu  3771 Nov 24 13:36 .bashrc
+drwxr-x---  4 deepeanshu deepanshu  4096 Nov 24 13:37 .cache
+drwxr-x---  4 deepeanshu deepanshu  4096 Nov 24 14:11 .config
+-rw-r--r--  1 deepeanshu deepanshu   277 Dec  6 09:20 .gitconfig
+-rw-------  1 deepeanshu deepanshu    20 Dec  6 09:26 .lesshst
+drwx------  3 deepeanshu deepanshu  4096 Nov 24 17:44 .local
+-rw-rw-r--  1 deepeanshu deepanshu     0 Dec  6 08:18 .motd_shown
+-rw-r--r--  1 deepeanshu deepanshu   807 Nov 24 13:36 .profile
+drwxr-xr-x  8 deepeanshu deepanshu  4096 Dec  6 09:26 DeveloperPortfolio
+drwxr-xr-x  8 deepeanshu deepanshu  4096 Nov 24 16:23 DeveloperPortfolio-backup
+drwxr-xr-x  2 deepeanshu deepanshu  4096 Dec  6 08:55 DeveloperPortfolio_Backups
+drwxr-xr-x  8 deepeanshu deepanshu  4096 Nov 28 16:30 DeveloperPortfolio_Rishav_20261206_092422
+drwxr-xr-x  3 deepeanshu deepanshu  4096 Nov 25 15:06 RishavChandra98
+drwxr-xr-x  3 deepeanshu deepanshu  4096 Nov 25 16:44 cse103_lab
+drwxr-xr-x  3 deepeanshu deepanshu  4096 Dec  3 14:04 developer-portfolio
+
+===== RUNNING PROCESSES =====
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.3  24252 15452 ?        Ss   09:14   0:00 /sbin/init
+root           2  0.0  0.0   3820  2524 hvc0     Sl+  09:14   0:00 /init
+root           3  0.0  0.0   3680  2216 hvc0     S+   09:14   0:00 init-watcher
+root           7  0.0  0.0   3820  2296 hvc0     Sl+  09:14   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          47  0.0  0.5  50680 20844 ?        S<s  09:14   0:00 /usr/lib/systemd/systemd-journald
+systemd+      78  0.0  0.3  22432 14516 ?        Ss   09:14   0:00 /usr/lib/systemd/systemd-resolved
+root          84  0.0  0.3  34720 12024 ?        Ss   09:14   0:00 /usr/lib/systemd/systemd-udevd
+root         134  0.0  0.0   2888  2016 ?        Ss   09:14   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
+root         138  0.0  0.0   4472  3088 ?        Ss   09:14   0:00 /usr/sbin/cron -f -P
+
+===== DISK USAGE =====
+Filesystem      Size  Used Avail Use% Mounted on
+none            1.9G     0  1.9G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
+/dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
+none            1.9G  4.0K  1.9G   1% /mnt/wsl
+drivers         477G   98G  379G  21% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.7G  954G   1% /
+none            1.9G   36K  1.9G   1% /mnt/wslg
+none            1.9G     0  1.9G   0% /usr/lib/wsl/lib
+rootfs          1.9G  3.4M  1.9G   1% /init
+none            1.9G  520K  1.9G   1% /run
+none            1.9G     0  1.9G   0% /run/lock
+none            1.9G     0  1.9G   0% /run/shm
+none            1.9G   80K  1.9G   1% /mnt/wslg/versions.txt
+none            1.9G   80K  1.9G   1% /mnt/wslg/doc
+C:\             477G   98G  379G  21% /mnt/c
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           1.9G     0  1.9G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           380M   12K  380M   1% /run/user/1000
+
+===== MEMORY USAGE =====
+               total        used        free      shared  buff/cache   available
+Mem:           3.7Gi       504Mi       3.1Gi       4.1Mi       282Mi       3.2Gi
+Swap:          1.0Gi          0B       1.0Gi
