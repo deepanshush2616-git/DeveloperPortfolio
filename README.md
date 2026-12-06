@@ -1,30 +1,30 @@
-# Deepanshu Sharma · DeveloperPortfolio
+# DeveloperPortfolio
 
-B.Tech CSE (Robotics & AI) · Roll 2601630029 · K.R. Mangalam University
+I am Deepanshu Sharma, a B.Tech CSE (AI & ML) student at K.R. Mangalam University. This portfolio documents my first-semester practice with Linux, Bash, Git, REST APIs and web development.
 
-CS Fundamentals (CSE103) capstone. The four exercises cover a Linux workstation, Bash automation, public APIs and a technical portfolio.
+## Portfolio sections
 
-| Question | Work |
-| --- | --- |
-| 1. Linux | [System profile and binary arithmetic](Linux/system_profile.md) · [Command output](Linux/commands_output.txt) |
-| 2. Shell scripting | [System report](ShellScripts/sysinfo.sh) · [Saved output](ShellScripts/sysinfo_output.txt) · [Backup](ShellScripts/backup.sh) · [Backup log](ShellScripts/backup.log) |
-| 3. APIs and Git | [API notes](API/api_summary.md) · [GitHub profile response](API/github_profile.json) · [Public posts](API/sample_posts.json) · [Python summary](API/profile_summary.py) |
-| 4. Portfolio | [Technical résumé](Portfolio/resume.pdf) · [Semester roadmap](Portfolio/learning_roadmap.md) · [Website source](index.html) |
+| Question | Section | Evidence |
+|---|---|---|
+| Q1 | Linux and binary representation | [System profile](Linux/system_profile.md), [Command outputs](Linux/commands_output.txt) |
+| Q2 | Shell scripting | [System report script](ShellScripts/sysinfo.sh), [Report output](ShellScripts/sysinfo_output.txt), [Backup script](ShellScripts/backup.sh), [Backup demo](Screenshots/backup_demo.png) |
+| Q3 | Git and REST APIs | [GitHub response](API/github_profile.json), [Public posts](API/sample_posts.json), [API summary](API/api_summary.md) |
+| Q4 | Professional portfolio | [Resume](Portfolio/resume.pdf), [Learning roadmap](Portfolio/learning_roadmap.md), [Website](https://deepanshush2616-git.github.io/DeveloperPortfolio/) |
 
-**Run the Linux exercises** on Ubuntu or WSL, from the repository root:
+## Run the scripts
 
 ```bash
-./Linux/capture.sh
-./ShellScripts/sysinfo.sh | tee ShellScripts/sysinfo_output.txt
-./ShellScripts/backup.sh "$PWD"
-python3 API/profile_summary.py
-git log --oneline
+chmod +x ShellScripts/sysinfo.sh ShellScripts/backup.sh
+./ShellScripts/sysinfo.sh
+./ShellScripts/backup.sh ~/DeveloperPortfolio
 ```
 
-The included readings were recorded on Ubuntu 26.04.1 LTS under WSL2. Running the first command again captures the current workstation. The backup archive and full log are saved in `~/DeveloperPortfolio_Backups/`.
+## Profile evidence
 
-Screenshots of saved Ubuntu output: [Linux workstation](Screenshots/linux_demo.png) · [System report](Screenshots/sysinfo_demo.png) · [Backup](Screenshots/backup_demo.png) · [API](Screenshots/api_demo.png)
+- [GitHub profile screenshot](Screenshots/github_profile.png)
+- [LinkedIn profile screenshot](Screenshots/linkedin_profile.png)
 
-[GitHub profile screenshot](Screenshots/github_profile.png) · [LinkedIn profile screenshot](Screenshots/linkedin_profile.png)
+## Professional links
 
-[GitHub](https://github.com/deepanshush2616-git) · [LinkedIn](https://www.linkedin.com/in/deepanshu-sharma-a56893432/) · [Portfolio website](https://deepanshush2616-git.github.io/DeveloperPortfolio/)
+- [GitHub](https://github.com/deepanshush2616-git)
+- [LinkedIn](https://www.linkedin.com/in/deepanshu-sharma-a56893432)
